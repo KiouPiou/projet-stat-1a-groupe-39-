@@ -1,4 +1,4 @@
-# Gagner au Loto 🍀 et remplir ma piscine de pièces d'or 🪙 
+# Gagner au Loto 🍀 et remplir ma piscine de pièces d'or 🪙 et de bitcoins ₿
 
 ## Présentation
 Analyser les résultats du Loto pour tenter de découvrir les combinaisons gagnantes !
